@@ -9,19 +9,23 @@
     </parent>
     <modelVersion>4.0.0</modelVersion>
     <artifactId>sky-pojo</artifactId>
+
     <dependencies>
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
         </dependency>
+
+        <!-- SpringBoot3 自带，无需指定版本 -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
-            <version>2.9.2</version>
         </dependency>
+
+        <!-- SpringBoot3 专用 Knife4j OpenAPI3 依赖 -->
         <dependency>
             <groupId>com.github.xiaoymin</groupId>
-            <artifactId>knife4j-spring-boot-starter</artifactId>
+            <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
         </dependency>
     </dependencies>
 </project>
